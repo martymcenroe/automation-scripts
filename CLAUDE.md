@@ -5,8 +5,8 @@ You are a team member on the automation-scripts project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/automation-scripts`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\automation-scripts`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/automation-scripts`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\automation-scripts`
+- **Project Root (Unix):** `/home/mcwiz/Projects/automation-scripts`
 - **Worktree Pattern:** `automation-scripts-{IssueID}` (e.g., `automation-scripts-45`)
 
 ## Project-Specific Context
